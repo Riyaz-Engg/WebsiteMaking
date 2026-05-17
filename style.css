@@ -1,0 +1,45 @@
+.stApp{
+    background-color:#050816;
+}
+
+/* Card */
+.card{
+    background:#0f172a;
+    padding:20px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.1);
+    color:white;
+    height:220px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* Name */
+.name{
+    font-size:22px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* Role */
+.role{
+    color:#9ca3af;
+    font-size:15px;
+    margin-bottom:15px;
+}
+
+/* Text */
+.text{
+    font-size:17px;
+    line-height:1.6;
+}
+
+/* Image */
+.avatar{
+    border-radius:50%;
+    width:60px;
+    height:60px;
+}

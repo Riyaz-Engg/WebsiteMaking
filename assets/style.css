@@ -1,0 +1,102 @@
+body {
+    background-color: black;
+}
+
+.stApp {
+    background: linear-gradient(
+        180deg,
+        #000000 0%,
+        #14062c 40%,
+        #5b21b6 100%
+    );
+}
+
+.hero {
+    text-align: center;
+    padding-top: 80px;
+}
+
+.title {
+    font-size: 90px;
+    font-weight: 700;
+    color: white;
+    line-height: 1.1;
+}
+
+.subtitle {
+    color: #d1d5db;
+    font-size: 20px;
+    max-width: 1050px;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+.note {
+    text-align: center;
+    color: #d1d5db;
+    margin-top: 10px;
+}
+
+.reviews {
+    text-align: center;
+    color: white;
+    margin-top: 70px;
+    font-size: 22px;
+}
+
+.stButton > button {
+    
+    
+    border-radius: 5px;
+    height: 40px;
+    width: 110px;
+    border: 1px solid;
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+
+.stButton > button:hover {
+    background-color: #d1d5db;
+    color: black;
+}
+.start-btn button {
+
+    
+    
+    border-radius: 5px;
+    height: 80px;
+    width: 160px;
+
+    font-size: 30px;
+
+
+    border: none;
+
+    
+
+    background: white;
+
+    color: black;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.start-btn button:hover {
+
+    background: #e5e7eb;
+
+    color: black;
+}
+
+
+
+
+
+
+
+
